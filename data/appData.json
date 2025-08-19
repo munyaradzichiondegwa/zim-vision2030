@@ -1,0 +1,320 @@
+{
+    "kpis": [
+        { "id": "kpi1", "title": "NDS1 GDP Growth Target", "value": 5, "current": 6.5, "unit": "%", "description": "Average annual GDP growth rate target under NDS1 (2021-2025)." },
+        { "id": "kpi2", "title": "Mining Sector Target (2023)", "value": 12, "current": 11.5, "unit": "B USD", "description": "Target for the mining industry's annual revenue by the end of 2023." },
+        { "id": "kpi3", "title": "Hwange Power Generation", "value": 600, "current": 600, "unit": "MW", "description": "Additional power added to the national grid by Hwange Units 7 & 8." },
+        { "id": "kpi4", "title": "Harare-Beitbridge Highway Rehab", "value": 580, "current": 500, "unit": "KM", "description": "Kilometers of the highway rehabilitated and open to traffic." }
+    ],
+    "programs": [
+        {
+            "id": "prog1",
+            "title": "Transitional Stabilisation Programme (TSP)",
+            "period": "2018-2020",
+            "description": "The TSP was a foundational economic reform agenda designed to stabilize the macro-economy and lay the groundwork for long-term growth. It focused on fiscal discipline, monetary policy reforms, and improving the business environment to attract investment.",
+            "details": [
+                "Fiscal Consolidation: Reduced the budget deficit and curtailed government borrowing.",
+                "Monetary Policy Reforms: Re-introduced the Zimbabwe Dollar and established an interbank foreign exchange market.",
+                "Governance Reforms: Initiated reforms in state-owned enterprises to improve efficiency and accountability.",
+                "Social Protection: Provided safety nets for vulnerable populations during the economic transition."
+            ],
+            "outcomes": "Successfully reduced inflation from hyperinflationary levels and stabilized the fiscal deficit, creating a foundation for the subsequent National Development Strategy 1 (NDS1).",
+            "image": "https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?w=600&q=80"
+        },
+        {
+            "id": "prog2",
+            "title": "National Development Strategy 1 (NDS1)",
+            "period": "2021-2025",
+            "description": "NDS1 is the first of two 5-year plans to achieve Vision 2030. It aims to accelerate inclusive economic growth, strengthen human capital, and build a more resilient nation by focusing on key productive sectors and infrastructure development.",
+            "details": [
+                "Economic Growth & Stability: Targeting an average annual GDP growth of 5%.",
+                "Food & Nutrition Security: Promoting climate-smart agriculture like Pfumvudza/Intwasa to ensure self-sufficiency.",
+                "Infrastructure & Utilities: Focusing on major projects in energy, transport, and water.",
+                "Human Capital Development: Improving education and healthcare systems.",
+                "Value Addition & Beneficiation: Increasing the value of exports, particularly in mining and agriculture."
+            ],
+            "outcomes": "Mid-term reviews show exceeded targets in GDP growth and agriculture. Key successes include the completion of Hwange Units 7 & 8, significant progress on the Beitbridge-Harare highway, and bumper harvests attributed to the Pfumvudza program.",
+            "image": "https://images.unsplash.com/photo-1600880292210-85938a069596?w=600&q=80"
+        },
+        {
+            "id": "prog3",
+            "title": "National Development Strategy 2 (NDS2)",
+            "period": "2026-2030",
+            "description": "NDS2 will be the final five-year plan to achieve Vision 2030. It will build on the successes of NDS1 to consolidate gains, enhance global competitiveness, and ensure the full realization of an upper middle-income society.",
+            "details": [
+                "Innovation & Technology: Driving the development of a digital economy and tech hubs like the Cyber City.",
+                "Global Competitiveness: Enhancing export capabilities and integrating into global value chains.",
+                "Digital Economy: Expanding digital infrastructure and promoting e-governance.",
+                "Sustainable Development: Focusing on green energy, environmental protection, and climate resilience.",
+                "Inclusive Growth: Ensuring that economic progress benefits all segments of the population."
+            ],
+            "outcomes": "Planned outcomes include achieving a GNI per capita of over US$4,000, reducing the poverty rate to under 25%, and achieving universal access to key services like electricity and water.",
+            "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80"
+        }
+    ],
+    "sectors": [
+        {
+            "id": "sec1",
+            "title": "Agriculture & Food Security",
+            "description": "The cornerstone of the economy. The focus is on climate-proofing agriculture through the Pfumvudza/Intwasa program, which promotes conservation farming. This initiative has significantly boosted yields and enhanced national food self-sufficiency.",
+            "details": [
+                "Pfumvudza/Intwasa Program: A climate-smart model adopted by over 3.5 million farmers, leading to increased yields.",
+                "Irrigation Development: Revitalizing and establishing new irrigation schemes to combat drought.",
+                "Livestock Growth Plan: Aims to increase the size and quality of the national herd.",
+                "Horticulture Recovery Plan: Focused on boosting high-value exports of fruits, flowers, and vegetables."
+            ],
+            "image": "https://images.unsplash.com/photo-1597916829826-02e5bb4a54e0?w=600&q=80"
+        },
+        {
+            "id": "sec2",
+            "title": "Mining",
+            "description": "A key driver of economic growth, with a target of creating a US$12 billion industry. The strategy centers on increasing production, value addition of minerals before export, and attracting new investment, particularly in lithium, gold, and PGMs.",
+            "details": [
+                "Value Addition & Beneficiation: Establishing smelters and refineries for platinum and lithium.",
+                "Lithium Exploitation: Capitalizing on being Africa's largest lithium producer to supply the global battery market.",
+                "Gold Production Enhancement: Supporting both large-scale and artisanal miners to increase output.",
+                "Exploration: Opening up new areas for mineral exploration to discover new deposits."
+            ],
+            "image": "https://images.unsplash.com/photo-1584282754659-0b6a52b04a27?w=600&q=80"
+        },
+        {
+            "id": "sec3",
+            "title": "Tourism & Hospitality",
+            "description": "Leveraging Zimbabwe's natural wonders and cultural heritage to become a prime tourist destination. The strategy involves destination marketing, infrastructure development (airports and hotels), and promoting Meetings, Incentives, Conferences, and Exhibitions (MICE) tourism.",
+            "details": [
+                "Destination Branding: Marketing Zimbabwe as a safe and attractive tourist destination.",
+                "Infrastructure Upgrades: Modernizing airports like R.G. Mugabe International and developing new hotels.",
+                "Community-Based Tourism: Empowering local communities to benefit from tourism.",
+                "Digital Tourism: Using online platforms and virtual tours to attract a global audience."
+            ],
+            "image": "https://images.unsplash.com/photo-1504829857134-4809f95546?w=600&q=80"
+        },
+        {
+            "id": "sec4",
+            "title": "Manufacturing & Industry",
+            "description": "Focused on re-tooling and revitalizing the industrial sector to increase local production, substitute imports, create jobs, and enhance export capacity. The government is promoting local content policies and creating special economic zones.",
+            "details": [
+                "Import Substitution: Supporting local companies to produce goods that are currently imported.",
+                "Export Growth: Providing incentives for manufacturers to export to regional and international markets.",
+                "Industrial Parks: Developing dedicated zones with reliable infrastructure for industrial activities.",
+                "Re-tooling Fund: Providing financial support for companies to upgrade their machinery and technology."
+            ],
+            "image": "https://images.unsplash.com/photo-1575994998734-29a149612c6f?w=600&q=80"
+        },
+        {
+            "id": "sec5",
+            "title": "Information & Communication Technology (ICT)",
+            "description": "Building a digital economy is a central pillar of Vision 2030. This involves massive investments in fibre optic networks, data centers, tech hubs, and promoting digital literacy and e-governance to improve service delivery and create new industries.",
+            "details": [
+                "Digital Infrastructure: Expanding fibre optic backbone and last-mile connectivity.",
+                "E-Governance: Digitizing government services to improve efficiency and reduce corruption.",
+                "Innovation Hubs: Supporting universities and tech startups to foster innovation.",
+                "Cyber City Project: Building a state-of-the-art smart city in Mount Hampden."
+            ],
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80"
+        },
+        {
+            "id": "sec6",
+            "title": "Health & Well-being",
+            "description": "Aims to ensure a healthy and productive nation by improving healthcare infrastructure, guaranteeing access to essential medicines, and strengthening primary healthcare services. The focus is on both preventing and treating diseases.",
+            "details": [
+                "Hospital Revitalization: Upgrading and re-equipping central and district hospitals.",
+                "Pharmaceutical Manufacturing: Promoting local production of essential medicines.",
+                "Primary Health Care: Expanding the clinic network to ensure services are within reach for all communities.",
+                "National Health Insurance: Developing a scheme to ensure universal health coverage."
+            ],
+            "image": "https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&q=80"
+        }
+    ],
+    "projects": [
+        {
+            "id": "proj1",
+            "title": "Beitbridge-Harare Highway Rehabilitation",
+            "description": "One of the most critical infrastructure projects, involving the widening and rehabilitation of the 580km highway that serves as a key trade route in the North-South Corridor. The project significantly improves safety and reduces transit times.",
+            "details": [
+                "Scope: Widening, resurfacing, and dualization of key sections.",
+                "Implementing Bodies: A consortium of local construction companies.",
+                "Impact: Enhanced regional trade, reduced accidents, and improved travel efficiency."
+            ],
+            "category": "Infrastructure",
+            "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80",
+            "status": "In Progress"
+        },
+        {
+            "id": "proj2",
+            "title": "Hwange Power Plant Units 7 & 8",
+            "description": "A landmark expansion of the Hwange power station, which added 600MW to the national grid. This project is a critical step towards achieving energy self-sufficiency, reducing power deficits, and driving industrial growth.",
+            "details": [
+                "Capacity: 2 x 300MW units.",
+                "Financier/Contractor: China Exim Bank / Sinohydro Corporation.",
+                "Impact: Drastically reduced load-shedding, supports mining and industrial demand."
+            ],
+            "category": "Energy",
+            "image": "https://images.unsplash.com/photo-1543488781-a71a84762577?w=600&q=80",
+            "status": "Completed"
+        },
+        {
+            "id": "proj3",
+            "title": "New Parliament Building",
+            "description": "The construction of a new, state-of-the-art parliament building in Mount Hampden. This iconic structure symbolizes a new era of governance and is the anchor project for the development of a new capital city area.",
+            "details": [
+                "Location: Mount Hampden, new administrative capital.",
+                "Funding: Grant from the Government of China.",
+                "Impact: Modern facility for the legislature, catalyst for the new city development."
+            ],
+            "category": "Government",
+            "image": "https://images.unsplash.com/photo-1604272493229-a1b7c2def043?w=600&q=80",
+            "status": "Completed"
+        },
+        {
+            "id": "proj4",
+            "title": "Mbudzi Interchange",
+            "description": "A complex, multi-level traffic interchange developed to de-congest the chronically gridlocked Mbudzi roundabout in Harare. It is the first of its kind in Zimbabwe and is crucial for easing traffic flow on the key artery connecting Harare to the southern regions.",
+            "details": [
+                "Features: 15 bridges and bridge-like structures, multiple slip lanes.",
+                "Implementing Bodies: A consortium of local construction companies (Tefoma).",
+                "Impact: Eliminates traffic congestion, improves safety, and modernizes Harare's road network."
+            ],
+            "category": "Infrastructure",
+            "image": "https://images.unsplash.com/photo-1618331834723-e7e0f15321e6?w=600&q=80",
+            "status": "Completed"
+        },
+        {
+            "id": "proj5",
+            "title": "Zim Cyber City Project",
+            "description": "A futuristic, US$500 million smart city being developed in Mount Hampden. It will feature high-tech office facilities, luxury villas, and advanced infrastructure, serving as a hub for innovation and the digital economy in the region.",
+            "details": [
+                "Developer: Mulk International (UAE-based).",
+                "Features: Smart homes, blockchain & AI integration, advanced security.",
+                "Impact: Aims to attract tech companies, create jobs, and establish a modern economic zone."
+            ],
+            "category": "Urban Development",
+            "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
+            "status": "Planned"
+        },
+        {
+            "id": "proj6",
+            "title": "Rural Electrification Program",
+            "description": "A large-scale, ongoing program managed by the Rural Electrification Agency (REA) to connect rural households, schools, clinics, and businesses to the national grid. This program is vital for fostering development and improving livelihoods in marginalized areas.",
+            "details": [
+                "Implementing Body: Rural Electrification Agency (REA).",
+                "Focus: Grid extension and promotion of solar mini-grids.",
+                "Impact: Improved educational outcomes, enhanced healthcare delivery, and creation of rural industries."
+            ],
+            "category": "Energy",
+            "image": "https://images.unsplash.com/photo-1624233957829-a04388e4aa80?w=600&q=80",
+            "status": "Ongoing"
+        },
+        {
+            "id": "proj7",
+            "title": "Gwayi-Shangani Dam",
+            "description": "A major dam construction project on the Gwayi River. Upon completion, it will be the third-largest inland water body in Zimbabwe and is expected to solve the perennial water problems of Bulawayo and create a greenbelt in the arid region.",
+            "details": [
+                "Scope: Dam construction and a 245km pipeline to Bulawayo.",
+                "Impact: Provides a long-term water solution for Bulawayo, enables large-scale irrigation.",
+                "Additional Benefit: Potential for hydro-power generation."
+            ],
+            "category": "Water & Sanitation",
+            "image": "https://images.unsplash.com/photo-1599454100988-a73733a3c28a?w=600&q=80",
+            "status": "In Progress"
+        }
+    ],
+    "news": [
+        {
+            "id": "news1",
+            "title": "IMF Projects 6% Growth for Zimbabwe in 2025",
+            "date": "June 19, 2025",
+            "description": "The International Monetary Fund (IMF) has projected a 6% economic growth for Zimbabwe in 2025, citing a strong rebound driven by improved macroeconomic stability, better climate conditions, and rising gold prices.",
+            "details": [],
+            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80"
+        },
+        {
+            "id": "news2",
+            "title": "Mbudzi Interchange Commissioned, Easing Harare Traffic Woes",
+            "date": "May 29, 2025",
+            "description": "The much-anticipated Mbudzi Interchange was officially commissioned and opened to traffic, marking the completion of a landmark project set to eliminate one of Harare's worst traffic bottlenecks.",
+            "details": [],
+            "image": "https://images.unsplash.com/photo-1568656896023-5534a5b487b3?w=600&q=80"
+        },
+        {
+            "id": "news3",
+            "title": "Pfumvudza Program Drives 290% Increase in Food Crop Production",
+            "date": "August 03, 2025",
+            "description": "The Pfumvudza/Intwasa program is credited with a 290% increase in food crop production for the 2024/2025 season, significantly enhancing household and national food security.",
+            "details": [],
+            "image": "https://images.unsplash.com/photo-1560493676-04071c5f467b?w=600&q=80"
+        },
+        {
+            "id": "news4",
+            "title": "President Commissions New Platinum Smelter, Boosting Value Addition",
+            "date": "June 12, 2025",
+            "description": "A new platinum smelter has been commissioned, a major milestone in the government's push for mineral value addition and beneficiation under NDS1 to increase export earnings.",
+            "details": [],
+            "image": "https://images.unsplash.com/photo-1549925243-947e0a8eaa8a?w=600&q=80"
+        },
+        {
+            "id": "news5",
+            "title": "Cyber City Construction Gains Momentum with 50 Villas Nearing Completion",
+            "date": "December 11, 2024",
+            "description": "Construction at the Zim Cyber City in Mount Hampden is accelerating, with infrastructure nearing completion and the first 50 luxury villas expected to be finished by March 2025.",
+            "details": [],
+            "image": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600&q=80"
+        }
+    ],
+    "resources": [
+        {
+            "id": "res1",
+            "title": "TSP Final Report",
+            "period": "2018-2020",
+            "description": "Comprehensive report on the Transitional Stabilisation Programme (TSP), including achievements, challenges, and lessons learned.",
+            "details": [],
+            "fileType": "PDF",
+            "fileSize": "4.2 MB",
+            "downloadLink": "#",
+            "image": "https://images.unsplash.com/photo-1583322503927-3c72e2b26b33?w=400"
+        },
+        {
+            "id": "res2",
+            "title": "NDS1 Mid-Term Review",
+            "period": "2021-2025",
+            "description": "Mid-term evaluation of the National Development Strategy 1 (NDS1), outlining progress against targets and recommending adjustments for the remaining period.",
+            "details": [],
+            "fileType": "PDF",
+            "fileSize": "5.8 MB",
+            "downloadLink": "#",
+            "image": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400"
+        },
+        {
+            "id": "res3",
+            "title": "Vision 2030 Strategy Document",
+            "period": "2018-2030",
+            "description": "The foundational document outlining Zimbabwe's Vision 2030, its strategic pillars, and the overarching objectives for becoming an upper middle-income society.",
+            "details": [],
+            "fileType": "PDF",
+            "fileSize": "7.5 MB",
+            "downloadLink": "#",
+            "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=400"
+        },
+        {
+            "id": "res4",
+            "title": "Annual Budget Statement (2025)",
+            "period": "2025",
+            "description": "The official national budget statement for the fiscal year 2025, detailing fiscal policy, revenue projections, and expenditure plans.",
+            "details": [],
+            "fileType": "PDF",
+            "fileSize": "3.1 MB",
+            "downloadLink": "#",
+            "image": "https://images.unsplash.com/photo-1554224155-1696413565d3?w=400"
+        },
+        {
+            "id": "res5",
+            "title": "Agricultural Policy Framework",
+            "period": "2023-2028",
+            "description": "A detailed framework for the transformation of the agricultural sector to ensure food security, promote exports, and improve rural livelihoods.",
+            "details": [],
+            "fileType": "DOCX",
+            "fileSize": "2.5 MB",
+            "downloadLink": "#",
+            "image": "https://images.unsplash.com/photo-1557828134-492aa9f95546?w=400"
+        }
+    ]
+}

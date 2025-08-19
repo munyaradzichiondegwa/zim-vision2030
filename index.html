@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zimbabwe Vision 2030 Portal - A New Era</title>
+    <meta name="description" content="A dynamic portal for Zimbabwe's Vision 2030, showcasing the nation's journey through TSP, NDS1, and NDS2 with interactive elements.">
+    <meta name="keywords" content="Vision 2030, Zimbabwe, NDS1, NDS2, TSP, Economic Development, Zimbabwe Economy, National Development">
+    <meta name="author" content="Munyaradzi Chiondegwa">
+    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Coat_of_arms_of_Zimbabwe.svg/100px-Coat_of_arms_of_Zimbabwe.svg.png" type="image/png">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="assets/styles/main.css">
+</head>
+
+<body class="bg-gray-100 dark:bg-gray-900 antialiased text-gray-800 dark:text-gray-200">
+    <!-- Theme Detection Script -->
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+    </script>
+
+    <!-- Header Section -->
+    <header class="sticky top-0 z-40 shadow-lg">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <a href="#" id="logo-link" data-page="home" class="flex items-center space-x-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Coat_of_arms_of_Zimbabwe.svg/40px-Coat_of_arms_of_Zimbabwe.svg.png" alt="Zimbabwe Coat of Arms" class="h-10">
+                    <div>
+                        <span class="text-xl font-bold">Zimbabwe Vision 2030</span>
+                        <p class="text-xs">National Development Portal</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-2">
+                    <a href="#" class="nav-link" data-page="home">Home</a>
+                    <a href="#" class="nav-link" data-page="overview">Overview</a>
+                    <a href="#" class="nav-link" data-page="programs">Programs</a>
+                    <a href="#" class="nav-link" data-page="sectors">Sectors</a>
+                    <a href="#" class="nav-link" data-page="projects">Projects</a>
+                    <a href="#" class="nav-link" data-page="news">News</a>
+                    <a href="#" class="nav-link" data-page="resources">Resources</a>
+                </nav>
+
+                <!-- Right-side Controls -->
+                <div class="flex items-center space-x-2">
+                    <div id="auth-section" class="hidden md:block">
+                        <!-- Auth buttons will be injected here -->
+                    </div>
+                    <button id="theme-toggle" type="button" class="p-2 rounded-full hover:bg-white/20" title="Toggle Theme">
+                        <i class="fas fa-moon hidden dark:inline"></i>
+                        <i class="fas fa-sun inline dark:hidden"></i>
+                    </button>
+                    <button id="menu-button" type="button" class="md:hidden p-2 rounded-full hover:bg-white/20" title="Toggle Mobile Menu">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="nav-list" class="hidden md:hidden mobile-menu">
+            <div class="container mx-auto px-4 pt-2 pb-4 space-y-2">
+                <a href="#" class="nav-link block" data-page="home">Home</a>
+                <a href="#" class="nav-link block" data-page="overview">Overview</a>
+                <a href="#" class="nav-link block" data-page="programs">Programs</a>
+                <a href="#" class="nav-link block" data-page="sectors">Sectors</a>
+                <a href="#" class="nav-link block" data-page="projects">Projects</a>
+                <a href="#" class="nav-link block" data-page="news">News</a>
+                <a href="#" class="nav-link block" data-page="resources">Resources</a>
+                <div id="mobile-auth-section" class="mt-4 pt-4 border-t border-white/20">
+                    <!-- Mobile auth buttons injected here -->
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area (Dynamically Populated) -->
+    <main id="main-content" class="transition-opacity duration-300 ease-in-out">
+        <!-- All page content will be rendered here by main.js -->
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="text-white pt-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Zimbabwe Vision 2030</h3>
+                    <p class="text-gray-300 mb-6">Towards an Upper Middle-Income Economy: Inclusive Growth, Innovation, and Resilience.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-yellow-300" title="Facebook"><i class="fab fa-facebook-f text-2xl"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-yellow-300" title="Twitter"><i class="fab fa-twitter text-2xl"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-yellow-300" title="YouTube"><i class="fab fa-youtube text-2xl"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="nav-link-footer text-gray-300 hover:text-yellow-300" data-page="overview">Overview</a></li>
+                        <li><a href="#" class="nav-link-footer text-gray-300 hover:text-yellow-300" data-page="programs">Programs</a></li>
+                        <li><a href="#" class="nav-link-footer text-gray-300 hover:text-yellow-300" data-page="sectors">Sectors</a></li>
+                        <li><a href="#" class="nav-link-footer text-gray-300 hover:text-yellow-300" data-page="news">News</a></li>
+                        <li><a href="#" class="nav-link-footer text-gray-300 hover:text-yellow-300" data-page="resources">Resources</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-start"><i class="fas fa-map-marker-alt mt-1 mr-3"></i><span>OPC, Munhumutapa Bldg, Harare</span></li>
+                        <li class="flex items-center"><i class="fas fa-envelope mr-3"></i><span>contact@vision2030.gov.zw</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Stay Updated</h3>
+                    <p class="text-gray-300 mb-4">Subscribe to our newsletter for the latest updates.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your Email" class="w-full p-2 rounded-l-lg border-0 text-gray-800 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                        <button type="submit" class="bg-yellow-400 text-black px-4 rounded-r-lg font-bold hover:bg-yellow-500">Go</button>
+                    </form>
+                </div>
+            </div>
+            <div class="mt-12 py-6 border-t border-green-700 dark:border-gray-700 text-center text-gray-400">
+                <p>&copy; <span id="current-year">2025</span> Zimbabwe Vision 2030 Portal | A Project by Munyaradzi Chiondegwa</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Universal Modal for CRUD Operations -->
+    <div id="contentModal" class="modal hidden">
+        <div class="modal-content max-w-2xl mx-auto">
+            <div class="flex justify-between items-center pb-3 mb-4 border-b border-gray-200 dark:border-gray-700">
+                <h3 id="modal-title" class="text-2xl font-bold">Modal Title</h3>
+                <button id="closeModal" type="button" class="text-gray-500 hover:text-red-500 dark:text-gray-400 dark:hover:text-white" title="Close Modal">
+                    <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            <form id="modal-form" class="space-y-4">
+                <input type="hidden" id="edit-id">
+                <input type="hidden" id="edit-type">
+                
+                <div>
+                    <label for="title" class="block text-sm font-medium mb-1">Title</label>
+                    <input type="text" id="title" class="modal-input" required>
+                </div>
+                <div>
+                    <label for="description" class="block text-sm font-medium mb-1">Description</label>
+                    <textarea id="description" class="modal-input" rows="3"></textarea>
+                </div>
+                 <div id="details-group">
+                    <label for="details" class="block text-sm font-medium mb-1">Details (separate with a semicolon ";")</label>
+                    <input type="text" id="details" class="modal-input" placeholder="Detail 1; Detail 2; Detail 3">
+                </div>
+                <div>
+                    <label for="image" class="block text-sm font-medium mb-1">Image URL</label>
+                    <input type="url" id="image" class="modal-input" placeholder="https://images.unsplash.com/...">
+                </div>
+                <div id="period-group">
+                    <label for="period" class="block text-sm font-medium mb-1">Period / Date</label>
+                    <input type="text" id="period" class="modal-input" placeholder="e.g., 2021-2025 or June 19, 2025">
+                </div>
+                <div id="category-group">
+                    <label for="category" class="block text-sm font-medium mb-1">Category</label>
+                    <input type="text" id="category" class="modal-input" placeholder="e.g., Infrastructure">
+                </div>
+                 <div id="status-group">
+                    <label for="status" class="block text-sm font-medium mb-1">Status</label>
+                    <select id="status" class="modal-input">
+                        <option>Planned</option>
+                        <option>In Progress</option>
+                        <option>Ongoing</option>
+                        <option>Completed</option>
+                    </select>
+                </div>
+                <div id="file-group" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div>
+                        <label for="fileType" class="block text-sm font-medium mb-1">File Type</label>
+                        <input type="text" id="fileType" class="modal-input" placeholder="e.g., PDF">
+                    </div>
+                     <div>
+                        <label for="fileSize" class="block text-sm font-medium mb-1">File Size</label>
+                        <input type="text" id="fileSize" class="modal-input" placeholder="e.g., 4.2 MB">
+                    </div>
+                     <div class="md:col-span-3">
+                        <label for="downloadLink" class="block text-sm font-medium mb-1">Download Link</label>
+                        <input type="url" id="downloadLink" class="modal-input" placeholder="#">
+                    </div>
+                </div>
+
+                <div class="flex justify-end pt-4">
+                    <button type="submit" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-2 px-6 rounded transition-colors">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Theme Toggle & App Logic -->
+    <script>
+        document.getElementById('theme-toggle').addEventListener('click', () => {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+    </script>
+    <script src="assets/scripts/main.js"></script>
+</body>
+
+</html>
